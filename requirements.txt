@@ -1,0 +1,4 @@
+bcrypt 
+oracledb
+python-dotenv
+requests
